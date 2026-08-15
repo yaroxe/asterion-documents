@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Документы Asterion</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #f0f6fc;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 16px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1f6feb, #8957e5);
+      font-size: 30px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .documents {
+      display: grid;
+      gap: 12px;
+    }
+
+    .document {
+      display: block;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color .15s ease, transform .15s ease;
+    }
+
+    .document:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .document-title {
+      font-size: 18px;
+      font-weight: 650;
+      margin-bottom: 6px;
+    }
+
+    .document-description {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="logo">✦</div>
+      <h1>Документы Asterion</h1>
+      <p class="subtitle">Информация об использовании сервиса и обработке данных</p>
+    </header>
+
+    <section class="documents">
+      <a class="document" href="terms.html">
+        <div class="document-title">📄 Пользовательское соглашение</div>
+        <div class="document-description">
+          Правила использования сервиса Asterion, тарифы, ограничения и условия предоставления услуг.
+        </div>
+      </a>
+
+      <a class="document" href="privacy.html">
+        <div class="document-title">🔐 Политика конфиденциальности</div>
+        <div class="document-description">
+          Информация о данных, которые могут обрабатываться при использовании Asterion, и целях их обработки.
+        </div>
+      </a>
+
+      <a class="document" href="personal-data.html">
+        <div class="document-title">👤 Согласие на обработку персональных данных</div>
+        <div class="document-description">
+          Условия предоставления согласия на обработку персональных данных при использовании сервиса.
+        </div>
+      </a>
+    </section>
+
+    <footer>
+      Asterion · Версия документов 1.0
+    </footer>
+  </main>
+</body>
+</html>
